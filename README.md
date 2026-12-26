@@ -19,36 +19,36 @@ table fills in after the workflow's first check.
 <!-- githup:start -->
 <!-- This table is written by GitHup (https://github.com/StuxGroup/GitHup); edits here are overwritten. -->
 
-**Partial outage** · [Live status page](https://status.stux.cloud/)
+**All systems operational** · [Live status page](https://status.stux.cloud/)
 
 | Group | Monitor | Status | Uptime (24 h) | Uptime (7 d) | Uptime (30 d) | Response time (24 h) |
 | ----- | ------- | ------ | ------------- | ------------ | ------------- | -------------------- |
-| Stux.Cloud | [Stux.Cloud](https://stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 263 ms |
-| Stux.Cloud | [Stux.Cloud Media CDN](https://global.media.stux.cloud/icon.png) | Up | 100.00% | 100.00% | 100.00% | 162 ms |
-| Regions | [Stux.Cloud United Kingdom Region](https://uk.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 262 ms |
-| Regions | [Stux.Cloud Spain Region](https://es.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 492 ms |
+| Stux.Cloud | [Stux.Cloud](https://stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 267 ms |
+| Stux.Cloud | [Stux.Cloud Media CDN](https://global.media.stux.cloud/icon.png) | Up | 100.00% | 100.00% | 100.00% | 169 ms |
+| Regions | [Stux.Cloud United Kingdom Region](https://uk.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 256 ms |
+| Regions | [Stux.Cloud Spain Region](https://es.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 489 ms |
 | Regions | [Stux.Cloud Finland Region](https://fi.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 553 ms |
-| Regions | [Stux.Cloud France Region](https://fr.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 504 ms |
-| Regions | [Stux.Cloud United States Region](https://us.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 226 ms |
-| Regions | [Stux.Cloud Canada Region](https://ca.stux.cloud/) | Up | 100.00% | 100.00% | 99.53% | 206 ms |
-| Regions | [Stux.Cloud EMEA Region](https://emea.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 236 ms |
-| Regions | [Stux.Cloud Europe Region](https://eu.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 264 ms |
-| Regions | [Stux.Cloud AMER Region](https://amer.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 252 ms |
-| Regions | [Stux.Cloud APAC Region](https://apac.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 249 ms |
-| Regions | [Stux.Cloud Australia Region](https://au.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 266 ms |
-| Regions | [Stux.Cloud Japan Region](https://jp.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 305 ms |
-| Regions | [Stux.Cloud Singapore Region](https://sg.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.67% | 342 ms |
-| Regions | [Stux.Cloud India Region](https://in.stux.cloud/) | **Down** | 88.23% | 93.04% | 95.83% | 352 ms |
-| Pages | [Stux.Cloud Region Page](https://regionpage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 133 ms |
-| Pages | [Stux.Cloud Instance Page](https://instancepage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 154 ms |
-| Pages | [Stux.Cloud Coming Soon Page](https://soonpage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 119 ms |
-| Pages | [Stux.Cloud Maintenance Page](https://maintenancepage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 117 ms |
-| Pages | [Stux.Cloud GitHub Pages Redirect](https://stuxcloud.github.io/) | Up | 100.00% | 100.00% | 100.00% | 77 ms |
-| Archived pages | [Stux.Cloud Region Page v2](https://regionpage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 111 ms |
-| Archived pages | [Stux.Cloud Instance Page v2](https://instancepage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 132 ms |
-| Archived pages | [Stux.Cloud Instance Page v1](https://instancepage-v1.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 117 ms |
-| Archived pages | [Stux.Cloud Coming Soon Page v2](https://soonpage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 128 ms |
-| Archived pages | [Stux.Cloud Maintenance Page v2](https://maintenancepage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 112 ms |
+| Regions | [Stux.Cloud France Region](https://fr.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 502 ms |
+| Regions | [Stux.Cloud United States Region](https://us.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 224 ms |
+| Regions | [Stux.Cloud Canada Region](https://ca.stux.cloud/) | Up | 100.00% | 100.00% | 99.53% | 203 ms |
+| Regions | [Stux.Cloud EMEA Region](https://emea.stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 242 ms |
+| Regions | [Stux.Cloud Europe Region](https://eu.stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 271 ms |
+| Regions | [Stux.Cloud AMER Region](https://amer.stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 258 ms |
+| Regions | [Stux.Cloud APAC Region](https://apac.stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 256 ms |
+| Regions | [Stux.Cloud Australia Region](https://au.stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 269 ms |
+| Regions | [Stux.Cloud Japan Region](https://jp.stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 302 ms |
+| Regions | [Stux.Cloud Singapore Region](https://sg.stux.cloud/) | Up | 88.88% | 93.16% | 95.70% | 337 ms |
+| Regions | [Stux.Cloud India Region](https://in.stux.cloud/) | Up | 88.88% | 93.16% | 95.85% | 354 ms |
+| Pages | [Stux.Cloud Region Page](https://regionpage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 131 ms |
+| Pages | [Stux.Cloud Instance Page](https://instancepage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 150 ms |
+| Pages | [Stux.Cloud Coming Soon Page](https://soonpage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 124 ms |
+| Pages | [Stux.Cloud Maintenance Page](https://maintenancepage.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 121 ms |
+| Pages | [Stux.Cloud GitHub Pages Redirect](https://stuxcloud.github.io/) | Up | 100.00% | 100.00% | 100.00% | 82 ms |
+| Archived pages | [Stux.Cloud Region Page v2](https://regionpage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 112 ms |
+| Archived pages | [Stux.Cloud Instance Page v2](https://instancepage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 133 ms |
+| Archived pages | [Stux.Cloud Instance Page v1](https://instancepage-v1.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 124 ms |
+| Archived pages | [Stux.Cloud Coming Soon Page v2](https://soonpage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 132 ms |
+| Archived pages | [Stux.Cloud Maintenance Page v2](https://maintenancepage-v2.stux.cloud/) | Up | 100.00% | 100.00% | 100.00% | 116 ms |
 <!-- githup:end -->
 
 ## What's monitored
